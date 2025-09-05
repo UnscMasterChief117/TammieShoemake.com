@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+@keyframes fallDrift {
+  0% {
+    transform: translateY(-50px) translateX(0px) rotate(0deg);
+    opacity: 1;
+  }
+  25% {
+    transform: translateY(25vh) translateX(15px) rotate(15deg);
+  }
+  50% {
+    transform: translateY(50vh) translateX(-15px) rotate(-15deg);
+    opacity: 0.8;
+  }
+  75% {
+    transform: translateY(75vh) translateX(10px) rotate(10deg);
+  }
+  100% {
+    transform: translateY(100vh) translateX(0px) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+.animate-heart-fall {
+  animation: fallDrift 6s linear infinite;
+}

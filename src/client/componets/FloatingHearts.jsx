@@ -41,6 +41,8 @@ export default function FloatingHearts() {
           ❤️
         </span>
       ))}
+      
     </div>
+
   );
 }
